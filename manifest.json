@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Inbox PR Labels",
+  "version": "1.0.0",
+  "description": "Shows PR labels on every card in the GitHub Pull Requests inbox (github.com/pulls/inbox), across all sections.",
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/pulls/inbox*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "world": "MAIN",
+      "run_at": "document_start"
+    }
+  ]
+}
